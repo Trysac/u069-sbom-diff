@@ -1,7 +1,6 @@
 # sbom-diff
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-sbom-diff)](https://pypi.org/project/trysac-sbom-diff/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-sbom-diff)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u069-sbom-diff/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u069-sbom-diff/actions/workflows/ci.yml)
 
 Compare two CycloneDX 1.4-1.6 JSON SBOMs: added, removed, upgraded, downgraded components and license changes keyed by normalised purl, with CI exit codes
@@ -15,10 +14,12 @@ code, without needing the .NET `cyclonedx-cli`.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-sbom-diff
+pip install "git+https://github.com/Trysac/u069-sbom-diff"
 # or
-uv add trysac-sbom-diff
+uv add "git+https://github.com/Trysac/u069-sbom-diff"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.

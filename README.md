@@ -58,6 +58,10 @@ Exit codes:
 - `1`: at least one `--fail-on` category is non-empty
 - `2`: invalid input or flags (bad format, unsupported version, too large, too deep, unknown category)
 
+## Agent skill
+
+`skill/sbom-diff/` is an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. It lets an agent compare two CycloneDX SBOMs using a single standard-library script (`scripts/sbom_diff.py`), without installing this package. Copy the folder into your agent's skills directory.
+
 ## Why not cyclonedx-cli?
 
 `cyclonedx-cli` is a .NET binary; `sbom-diff` is a stdlib-only Python package that runs anywhere the Python environment runs.

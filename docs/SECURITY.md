@@ -21,7 +21,7 @@ Not defended:
 - **Semantic trust**: the library reports what the SBOM declares; it does not verify signatures, hashes or whether declared licenses are correct.
 - **Vulnerability status**: the library does not check components against vulnerability databases.
 
-Supply chain: no runtime dependencies. Dependabot runs weekly and GitHub Actions are pinned to major versions.
+Supply chain: no runtime dependencies. GitHub Actions are pinned to major versions.
 
 Secrets: `gitleaks` runs in the local gates and in CI.
 
